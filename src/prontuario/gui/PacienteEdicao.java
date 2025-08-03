@@ -55,21 +55,17 @@ public class PacienteEdicao extends JDialog implements ActionListener {
     }
 
     private void setupComponents() {
-        // Tabela de Pacientes
         String[] colunas = {"ID", "Nome", "CPF", "Data de Nascimento"};
         tableModel = new DefaultTableModel(colunas, 0);
         pacienteTable = new JTable(tableModel);
         
-        // Campos de Edição
         nomeField = new JTextField(20);
         cpfField = new JTextField(20);
         dataNascimentoField = new JTextField(20);
 
-        // Botões
         atualizarButton = new JButton("Atualizar");
         sairButton = new JButton("Sair");
         
-        // Adicionar tooltips
         atualizarButton.setToolTipText("Atualiza os dados do paciente selecionado.");
         sairButton.setToolTipText("Fecha a janela sem salvar.");
     }
@@ -77,11 +73,9 @@ public class PacienteEdicao extends JDialog implements ActionListener {
     private void setupLayout() {
         setLayout(new BorderLayout());
         
-        // Painel de Tabela
         JScrollPane scrollPane = new JScrollPane(pacienteTable);
         add(scrollPane, BorderLayout.CENTER);
 
-        // Painel de Formulário de Edição
         JPanel formPanel = new JPanel(new GridLayout(3, 2, 10, 10));
         formPanel.setBorder(BorderFactory.createTitledBorder("Editar Dados do Paciente"));
         formPanel.add(new JLabel("Nome:"));

@@ -4,22 +4,19 @@ import java.time.LocalDate;
 
 public class Exame {
     private Long id;
-    private Paciente paciente; // NOVO: Objeto Paciente
+    private Paciente paciente;
     private LocalDate dataExame;
     private String descricao;
 
-    // Construtor vazio
     public Exame() {
     }
 
-    // Construtor para novo exame (sem ID)
     public Exame(Paciente paciente, LocalDate dataExame, String descricao) {
         this.paciente = paciente;
         this.dataExame = dataExame;
         this.descricao = descricao;
     }
 
-    // Construtor completo para carregar do banco de dados
     public Exame(Long id, Paciente paciente, LocalDate dataExame, String descricao) {
         this.id = id;
         this.paciente = paciente;
@@ -27,7 +24,6 @@ public class Exame {
         this.descricao = descricao;
     }
 
-    // Getters e Setters
     public Long getId() {
         return id;
     }
@@ -36,7 +32,6 @@ public class Exame {
         this.id = id;
     }
 
-    // GETTER e SETTER para o objeto Paciente
     public Paciente getPaciente() {
         return paciente;
     }
@@ -45,7 +40,6 @@ public class Exame {
         this.paciente = paciente;
     }
 
-    // Método para obter apenas o ID do paciente (útil para o DAO)
     public Long getPacienteId() {
         return paciente != null ? paciente.getId() : null;
     }

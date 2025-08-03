@@ -57,7 +57,7 @@ public class PacienteLocalizar extends JDialog implements ActionListener {
         
         porNomeRadio = new JRadioButton("Por Nome");
         porCpfRadio = new JRadioButton("Por CPF");
-        porNomeRadio.setSelected(true); // Padrão
+        porNomeRadio.setSelected(true); 
         
         buscaGroup = new ButtonGroup();
         buscaGroup.add(porNomeRadio);
@@ -105,13 +105,13 @@ public class PacienteLocalizar extends JDialog implements ActionListener {
             return;
         }
 
-        tableModel.setRowCount(0); // Limpa a tabela
+        tableModel.setRowCount(0);
         
         try {
             List<Paciente> resultados;
             if (porNomeRadio.isSelected()) {
                 resultados = pacienteDao.findByNome(termo);
-            } else { // porCpfRadio is selected
+            } else {
                 Paciente paciente = pacienteDao.findByCpf(termo);
                 resultados = (paciente != null) ? List.of(paciente) : List.of();
             }

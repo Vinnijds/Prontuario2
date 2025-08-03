@@ -106,7 +106,6 @@ public class ExameDao {
         return exames;
     }
     
-    // MÉTODO NOVO para buscar por nome de paciente
     public List<Exame> findByPacienteNome(String nome) {
         List<Exame> exames = new ArrayList<>();
         String sql = "SELECT e.*, p.nome FROM exames e JOIN pacientes p ON e.paciente_id = p.id WHERE p.nome LIKE ?";

@@ -47,14 +47,13 @@ public class PacienteCadastro extends JDialog implements ActionListener {
 
     private void setupComponents() {
         nomeField = new JTextField(20);
-        cpfField = new JFormattedTextField(); // Use JFormattedTextField para CPF
-        dataNascimentoField = new JFormattedTextField(); // Use JFormattedTextField para Data
+        cpfField = new JFormattedTextField(); 
+        dataNascimentoField = new JFormattedTextField(); 
 
         salvarButton = new JButton("Salvar");
         limparButton = new JButton("Limpar");
         sairButton = new JButton("Sair");
         
-        // Adicionar tooltips
         salvarButton.setToolTipText("Salva o novo paciente no banco de dados.");
         limparButton.setToolTipText("Limpa todos os campos do formulário.");
         sairButton.setToolTipText("Fecha a janela sem salvar.");

@@ -3,7 +3,7 @@ package prontuario.main;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 
-import prontuario.db.DatabaseConnection; // Verifique se essa linha existe
+import prontuario.db.DatabaseConnection;
 import prontuario.gui.TelaPrincipal;
 
 public class Main {

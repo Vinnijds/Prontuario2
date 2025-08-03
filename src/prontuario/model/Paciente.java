@@ -8,18 +8,15 @@ public class Paciente {
     private String cpf;
     private LocalDate dataNascimento;
 
-    // Construtor vazio (padrão)
     public Paciente() {
     }
 
-    // CONSTRUTOR PARA NOVO PACIENTE (SEM ID) - ESTE É O NOVO!
     public Paciente(String nome, String cpf, LocalDate dataNascimento) {
         this.nome = nome;
         this.cpf = cpf;
         this.dataNascimento = dataNascimento;
     }
 
-    // Construtor completo (com ID) para carregar do banco de dados
     public Paciente(Long id, String nome, String cpf, LocalDate dataNascimento) {
         this.id = id;
         this.nome = nome;
@@ -27,7 +24,6 @@ public class Paciente {
         this.dataNascimento = dataNascimento;
     }
 
-    // Getters e Setters
     public Long getId() {
         return id;
     }

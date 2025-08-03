@@ -18,10 +18,10 @@ public class TelaPrincipal extends JFrame implements ActionListener {
     private static final long serialVersionUID = 1L;
 
     private JMenuBar menuBar;
-    private JMenu menuPacientes, menuExames, menuResumo, menuSair; // NOVO: menuResumo
+    private JMenu menuPacientes, menuExames, menuResumo, menuSair;
     private JMenuItem novoPaciente, editarPaciente, localizarPaciente, excluirPaciente;
     private JMenuItem novoExame, editarExame, localizarExame, excluirExame;
-    private JMenuItem resumo, sair; // NOVO: JMenuItem resumo
+    private JMenuItem resumo, sair;
 
     public TelaPrincipal() {
         setTitle("Sistema de Gerenciamento de Pacientes e Exames");
@@ -65,7 +65,7 @@ public class TelaPrincipal extends JFrame implements ActionListener {
         menuExames.add(localizarExame);
         menuExames.add(excluirExame);
         
-        // NOVO: Menu Resumo
+        
         menuResumo = new JMenu("Resumo");
         resumo = new JMenuItem("Ver Resumo");
         menuResumo.add(resumo);
@@ -76,7 +76,7 @@ public class TelaPrincipal extends JFrame implements ActionListener {
         
         menuBar.add(menuPacientes);
         menuBar.add(menuExames);
-        menuBar.add(menuResumo); // Adiciona o novo menu
+        menuBar.add(menuResumo);
         menuBar.add(menuSair);
         
         setJMenuBar(menuBar);
@@ -100,7 +100,7 @@ public class TelaPrincipal extends JFrame implements ActionListener {
         localizarExame.addActionListener(this);
         excluirExame.addActionListener(this);
         
-        resumo.addActionListener(this); // NOVO: Listener para o botão de resumo
+        resumo.addActionListener(this);
         sair.addActionListener(this);
     }
 
@@ -125,7 +125,7 @@ public class TelaPrincipal extends JFrame implements ActionListener {
                 new ExameLocalizar(this).setVisible(true);
             } else if (source == excluirExame) {
                 new ExameDelet(this).setVisible(true);
-            } else if (source == resumo) { // NOVO: Lógica para abrir a janela de resumo
+            } else if (source == resumo) { 
                 new ResumoDialog(null).setVisible(true);
             } else if (source == sair) {
                 confirmarSaida();

@@ -140,7 +140,6 @@ public class ExameEdicao extends JDialog implements ActionListener {
         if (linhaSelecionada >= 0) {
             exameSelecionadoId = (Long) tableModel.getValueAt(linhaSelecionada, 0);
             
-            // O paciente deve ser selecionado no JComboBox com base no nome
             String nomePaciente = (String) tableModel.getValueAt(linhaSelecionada, 1);
             for (int i = 0; i < pacienteComboBox.getItemCount(); i++) {
                 if (pacienteComboBox.getItemAt(i).getNome().equals(nomePaciente)) {
